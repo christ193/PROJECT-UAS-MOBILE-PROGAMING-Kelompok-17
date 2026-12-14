@@ -3,8 +3,8 @@
  * Justin Weiry Halim (825240023)
  * Reyhan Kardianto   (825230024)
 
-Panduan Instalasi dan Penggunaan Aplikasi E-Commerce Astro terbagi menjadi 3 bagian:
-Selamat Mencoba aplikasi Ecommers - Astro
+Panduan Instalasi dan Penggunaan Aplikasi E-Commerce NUVORA terbagi menjadi 3 bagian:
+Selamat Mencoba aplikasi Ecommers - NUVORA
 
 A. Tahap Pemasangan Aplikasi
 1) Unduh berkas Project melalui tautan GitHub berikut: https://github.com/christ193/PROJECT-UAS-MOBILE-PROGAMING-Kelompok-17.
@@ -19,7 +19,7 @@ A. Tahap Pemasangan Aplikasi
 B. Panduan Penggunaan untuk Pengguna User
 1) Apabila belum memiliki akun, lakukan pendaftaran terlebih dahulu dengan mengisi alamat email dan kata sandi.
 2) Setelah pendaftaran berhasil, masuk menggunakan akun yang baru saja dibuat.
-3) Halaman beranda aplikasi Astro akan tampil dan siap digunakan.
+3) Halaman beranda aplikasi NUVORA akan tampil dan siap digunakan.
 4) Untuk mulai berbelanja, pilih produk yang diinginkan lalu masukkan ke dalam keranjang.
 5) Jika ingin menyimpan produk sebagai favorit, tekan ikon hati; produk tersebut akan otomatis tersimpan di menu wishlist.
 6) Bila sudah yakin dengan pilihan, lanjutkan ke proses checkout.
