@@ -357,7 +357,7 @@ class _MainScreenState extends State<MainScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'ASTRO',
+                        'NUVORA',
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
                           fontSize: 25,

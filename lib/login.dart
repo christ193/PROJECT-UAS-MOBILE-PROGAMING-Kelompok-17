@@ -95,7 +95,7 @@ class _LoginScreenState extends State<LoginScreen> {
         Icon(Icons.shopping_cart_checkout, size: 80, color: Colors.blue),
         SizedBox(height: 16),
         Text(
-          'ASTRO',
+          'NUVORA',
           style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
         ),
         SizedBox(height: 8),

@@ -417,7 +417,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen> {
               children: [
                 const Icon(Icons.circle, color: Colors.green, size: 24),
                 const SizedBox(width: 8),
-                Text('Astro', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, fontStyle: FontStyle.italic, color: text)),
+                Text('NUVORA', style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, fontStyle: FontStyle.italic, color: text)),
               ],
             ),
           ),
